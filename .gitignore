@@ -1,0 +1,18 @@
+# Altium Designer temporary files
+*.Tmp
+*.LOG
+*.Bak
+*.bkp
+*.PrjPcbStructure
+History/
+__Previews__/
+*.SchDocPreview
+*.PcbDocPreview
+
+# Output files
+Project Outputs/
+Outputs/
+
+# OS files
+Thumbs.db
+.DS_Store
